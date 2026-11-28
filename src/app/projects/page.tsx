@@ -18,12 +18,12 @@ const projects = [
   {
     description:
       "SSR-safe dark mode and theming for Next.js, TanStack Start, React Router, and many more.",
-    href: "https://ssr-themes.cadams.io",
+    href: "https://ssrthemes.com/",
     name: "ssr-themes",
   },
   {
     description: "Fractional indexing without conflicts.",
-    href: "https://github.com/0xcadams/fugue",
+    href: "https://github.com/madebyentropy/fugue",
     name: "fugue",
   },
   {
